@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>N Queens AI Solver</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>N-Queens AI Solver</h1>
+
+    <div class="controls">
+      <input id="nInput" type="number" placeholder="Enter N ≥ 4" />
+
+      <select id="mode">
+        <option value="player">Player Mode</option>
+
+        <option value="ai-step">AI Step-by-Step</option>
+
+        <option value="ai-instant">AI Instant Solution</option>
+      </select>
+
+      <label>Speed:</label>
+
+      <input
+        type="range"
+        id="speed"
+        min="100"
+        max="1000"
+        step="100"
+        value="400"
+      />
+
+      <br /><br />
+
+      <button onclick="startGame()">Start</button>
+
+      <button onclick="undoMove()">Undo</button>
+
+      <button onclick="resetGame()">Reset</button>
+    </div>
+
+    <h2 id="status"></h2>
+
+    <div id="board"></div>
+
+    <script src="solver.js"></script>
+    <script src="agent.js"></script>
+    <script src="board.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
