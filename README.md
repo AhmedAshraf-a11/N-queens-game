@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/3547f95d-466b-4056-9806-1ed308226d12
+
 # ♛ N-Queens AI Web Application
 
 An interactive web-based implementation of the **N-Queens Problem** using **Backtracking Algorithm** and a **Goal-Based Agent** approach.
@@ -145,3 +149,9 @@ According to AI environment classification:
 - Discrete
 
 ---
+## 📊 Project Demo
+
+
+https://github.com/user-attachments/assets/f77e9387-e78f-4ab2-ac0d-f30dfdd75adb
+
+
